@@ -86,7 +86,7 @@ Member (Researcher): Chris Evers</p></br>
 
 <h2>User Types and Roles</h2>
 
-<img src="assets/img/rolesAndType.png" />
+<img src="https://github.com/DCox2016/SFSeniorProject2021Group3/blob/main/assets/img/rolesAndType.png" />
 
 
 
