@@ -1,1 +1,1 @@
-![](https://embed.creately.com/2lCznxwm0TI?token=GaKZhf3CUt5VrwOL&type=svg)
+![](https://github.com/DCox2016/SFSeniorProject2021Group3/blob/main/assets/img/userSignUpAndSignIn.png)
